@@ -1,5 +1,5 @@
 {
- "computed_at": "2026-11-23",
+ "computed_at": "2026-11-30",
  "query": "SELECT DISTINCT ?item ?itemLabel ?sitelinks WHERE { { ?item wdt:P452 wd:Q12752882 . } UNION { ?item wdt:P1056 wd:Q131207 . } ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . ?item wikibase:sitelinks ?sitelinks . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } ORDER BY DESC(?sitelinks) LIMIT 1000",
  "candidates": [
   {
@@ -8,13 +8,13 @@
    "sitelinks": 65
   },
   {
-   "qid": "Q156077",
-   "label": "L'Or\u00e9al",
-   "sitelinks": 59
-  },
-  {
    "qid": "Q332477",
    "label": "Victoria\u2019s Secret",
+   "sitelinks": 60
+  },
+  {
+   "qid": "Q156077",
+   "label": "L'Or\u00e9al",
    "sitelinks": 59
   },
   {
@@ -233,16 +233,6 @@
    "sitelinks": 11
   },
   {
-   "qid": "Q16176002",
-   "label": "Innisfree",
-   "sitelinks": 11
-  },
-  {
-   "qid": "Q3131210",
-   "label": "Natura Cosm\u00e9ticos S.A.",
-   "sitelinks": 11
-  },
-  {
    "qid": "Q116030556",
    "label": "Rare Beauty",
    "sitelinks": 11
@@ -250,6 +240,16 @@
   {
    "qid": "Q77659264",
    "label": "Haus Laboratories",
+   "sitelinks": 11
+  },
+  {
+   "qid": "Q16176002",
+   "label": "Innisfree",
+   "sitelinks": 11
+  },
+  {
+   "qid": "Q3131210",
+   "label": "Natura Cosm\u00e9ticos S.A.",
    "sitelinks": 11
   },
   {
@@ -263,13 +263,13 @@
    "sitelinks": 10
   },
   {
-   "qid": "Q18208332",
-   "label": "Johnson's Baby",
+   "qid": "Q1578717",
+   "label": "Rochas",
    "sitelinks": 10
   },
   {
-   "qid": "Q1578717",
-   "label": "Rochas",
+   "qid": "Q18208332",
+   "label": "Johnson's Baby",
    "sitelinks": 10
   },
   {
@@ -278,13 +278,13 @@
    "sitelinks": 10
   },
   {
-   "qid": "Q4350170",
-   "label": "Lumene",
+   "qid": "Q6479731",
+   "label": "Lakm\u00e9 Cosmetics",
    "sitelinks": 10
   },
   {
-   "qid": "Q6479731",
-   "label": "Lakm\u00e9 Cosmetics",
+   "qid": "Q4350170",
+   "label": "Lumene",
    "sitelinks": 10
   },
   {
@@ -303,13 +303,13 @@
    "sitelinks": 9
   },
   {
-   "qid": "Q3485326",
-   "label": "Sisley",
+   "qid": "Q4688560",
+   "label": "Aesop",
    "sitelinks": 9
   },
   {
-   "qid": "Q4688560",
-   "label": "Aesop",
+   "qid": "Q3485326",
+   "label": "Sisley",
    "sitelinks": 9
   },
   {
@@ -323,6 +323,11 @@
    "sitelinks": 9
   },
   {
+   "qid": "Q1999812",
+   "label": "K\u00e9rastase",
+   "sitelinks": 8
+  },
+  {
    "qid": "Q16174973",
    "label": "Etude House",
    "sitelinks": 8
@@ -333,19 +338,14 @@
    "sitelinks": 8
   },
   {
-   "qid": "Q1999812",
-   "label": "K\u00e9rastase",
-   "sitelinks": 8
-  },
-  {
    "qid": "Q13220217",
    "label": "Super-Pharm",
    "sitelinks": 8
   },
   {
-   "qid": "Q1703526",
-   "label": "JOOP!",
-   "sitelinks": 7
+   "qid": "Q23671513",
+   "label": "NYX Professional Makeup",
+   "sitelinks": 8
   },
   {
    "qid": "Q117086143",
@@ -353,8 +353,8 @@
    "sitelinks": 7
   },
   {
-   "qid": "Q4043688",
-   "label": "Manic Panic",
+   "qid": "Q1703526",
+   "label": "JOOP!",
    "sitelinks": 7
   },
   {
@@ -363,18 +363,18 @@
    "sitelinks": 7
   },
   {
-   "qid": "Q23671513",
-   "label": "NYX Professional Makeup",
-   "sitelinks": 7
-  },
-  {
-   "qid": "Q30595852",
-   "label": "Byredo",
+   "qid": "Q4043688",
+   "label": "Manic Panic",
    "sitelinks": 7
   },
   {
    "qid": "Q12752882",
    "label": "cosmetics industry",
+   "sitelinks": 7
+  },
+  {
+   "qid": "Q30595852",
+   "label": "Byredo",
    "sitelinks": 7
   },
   {
@@ -408,6 +408,11 @@
    "sitelinks": 6
   },
   {
+   "qid": "Q12728140",
+   "label": "Farmec",
+   "sitelinks": 6
+  },
+  {
    "qid": "Q4695024",
    "label": "Ahava",
    "sitelinks": 6
@@ -415,11 +420,6 @@
   {
    "qid": "Q4827965",
    "label": "Aveda",
-   "sitelinks": 6
-  },
-  {
-   "qid": "Q12728140",
-   "label": "Farmec",
    "sitelinks": 6
   },
   {
@@ -443,11 +443,6 @@
    "sitelinks": 5
   },
   {
-   "qid": "Q15982607",
-   "label": "OPI Products",
-   "sitelinks": 5
-  },
-  {
    "qid": "Q1574066",
    "label": "Alberto-Culver",
    "sitelinks": 5
@@ -455,6 +450,11 @@
   {
    "qid": "Q2052213",
    "label": "Douglas Holding",
+   "sitelinks": 5
+  },
+  {
+   "qid": "Q15982607",
+   "label": "OPI Products",
    "sitelinks": 5
   },
   {
@@ -488,6 +488,16 @@
    "sitelinks": 5
   },
   {
+   "qid": "Q106670902",
+   "label": "Charlotte Tilbury Beauty",
+   "sitelinks": 4
+  },
+  {
+   "qid": "Q1872841",
+   "label": "Parfums Lubin",
+   "sitelinks": 4
+  },
+  {
    "qid": "Q15925466",
    "label": "Pechoin",
    "sitelinks": 4
@@ -495,11 +505,6 @@
   {
    "qid": "Q16984395",
    "label": "Birchbox",
-   "sitelinks": 4
-  },
-  {
-   "qid": "Q1872841",
-   "label": "Parfums Lubin",
    "sitelinks": 4
   },
   {
@@ -513,28 +518,13 @@
    "sitelinks": 4
   },
   {
-   "qid": "Q106670902",
-   "label": "Charlotte Tilbury Beauty",
-   "sitelinks": 4
-  },
-  {
-   "qid": "Q3438623",
-   "label": "Roger & Gallet",
-   "sitelinks": 4
-  },
-  {
-   "qid": "Q4942162",
-   "label": "Bonne Bell",
+   "qid": "Q10536847",
+   "label": "IsaDora cosmetics",
    "sitelinks": 4
   },
   {
    "qid": "Q5362329",
    "label": "Elizabeth Arden",
-   "sitelinks": 4
-  },
-  {
-   "qid": "Q10536847",
-   "label": "IsaDora cosmetics",
    "sitelinks": 4
   },
   {
@@ -553,13 +543,13 @@
    "sitelinks": 4
   },
   {
-   "qid": "Q22343638",
-   "label": "Kryolan",
+   "qid": "Q3438623",
+   "label": "Roger & Gallet",
    "sitelinks": 4
   },
   {
-   "qid": "Q48941923",
-   "label": "Natura Siberica",
+   "qid": "Q4942162",
+   "label": "Bonne Bell",
    "sitelinks": 4
   },
   {
@@ -570,6 +560,41 @@
   {
    "qid": "Q19988222",
    "label": "Tory Burch LLC",
+   "sitelinks": 4
+  },
+  {
+   "qid": "Q54959010",
+   "label": "ColourPop Cosmetics",
+   "sitelinks": 4
+  },
+  {
+   "qid": "Q60743811",
+   "label": "Huda Beauty",
+   "sitelinks": 4
+  },
+  {
+   "qid": "Q67810810",
+   "label": "Dermacol",
+   "sitelinks": 4
+  },
+  {
+   "qid": "Q62874140",
+   "label": "Rituals",
+   "sitelinks": 4
+  },
+  {
+   "qid": "Q22343638",
+   "label": "Kryolan",
+   "sitelinks": 4
+  },
+  {
+   "qid": "Q48941923",
+   "label": "Natura Siberica",
+   "sitelinks": 4
+  },
+  {
+   "qid": "Q132188357",
+   "label": "Codex Labs",
    "sitelinks": 4
   },
   {
@@ -593,24 +618,19 @@
    "sitelinks": 4
   },
   {
-   "qid": "Q132188357",
-   "label": "Codex Labs",
-   "sitelinks": 4
+   "qid": "Q85865456",
+   "label": "Glossier",
+   "sitelinks": 3
   },
   {
-   "qid": "Q54959010",
-   "label": "ColourPop Cosmetics",
-   "sitelinks": 4
+   "qid": "Q119051016",
+   "label": "L'Occitane Group",
+   "sitelinks": 3
   },
   {
-   "qid": "Q60743811",
-   "label": "Huda Beauty",
-   "sitelinks": 4
-  },
-  {
-   "qid": "Q67810810",
-   "label": "Dermacol",
-   "sitelinks": 4
+   "qid": "Q1776388",
+   "label": "Klosterfrau Melissengeist",
+   "sitelinks": 3
   },
   {
    "qid": "Q17008691",
@@ -623,18 +643,13 @@
    "sitelinks": 3
   },
   {
-   "qid": "Q1776388",
-   "label": "Klosterfrau Melissengeist",
+   "qid": "Q5655156",
+   "label": "Hard Candy, LLC",
    "sitelinks": 3
   },
   {
-   "qid": "Q85865456",
-   "label": "Glossier",
-   "sitelinks": 3
-  },
-  {
-   "qid": "Q119051016",
-   "label": "L'Occitane Group",
+   "qid": "Q7405065",
+   "label": "Sally Beauty Holdings",
    "sitelinks": 3
   },
   {
@@ -653,23 +668,23 @@
    "sitelinks": 3
   },
   {
-   "qid": "Q5655156",
-   "label": "Hard Candy, LLC",
+   "qid": "Q27863816",
+   "label": "Brihans Natural Products",
    "sitelinks": 3
   },
   {
-   "qid": "Q7405065",
-   "label": "Sally Beauty Holdings",
+   "qid": "Q72342808",
+   "label": "Jeffree Star Cosmetics",
+   "sitelinks": 3
+  },
+  {
+   "qid": "Q76089779",
+   "label": "Il Makiage",
    "sitelinks": 3
   },
   {
    "qid": "Q23731275",
    "label": "CeraVe",
-   "sitelinks": 3
-  },
-  {
-   "qid": "Q27863816",
-   "label": "Brihans Natural Products",
    "sitelinks": 3
   },
   {
@@ -693,21 +708,6 @@
    "sitelinks": 3
   },
   {
-   "qid": "Q72342808",
-   "label": "Jeffree Star Cosmetics",
-   "sitelinks": 3
-  },
-  {
-   "qid": "Q76089779",
-   "label": "Il Makiage",
-   "sitelinks": 3
-  },
-  {
-   "qid": "Q17192252",
-   "label": "Albion",
-   "sitelinks": 2
-  },
-  {
    "qid": "Q104844059",
    "label": "Merle Norman Cosmetics",
    "sitelinks": 2
@@ -728,23 +728,18 @@
    "sitelinks": 2
   },
   {
-   "qid": "Q4874312",
-   "label": "Bayankala",
-   "sitelinks": 2
-  },
-  {
-   "qid": "Q4930376",
-   "label": "Bluemercury",
-   "sitelinks": 2
-  },
-  {
-   "qid": "Q5050948",
-   "label": "Caswell-Massey",
+   "qid": "Q17192252",
+   "label": "Albion",
    "sitelinks": 2
   },
   {
    "qid": "Q4529583",
    "label": "Evalar",
+   "sitelinks": 2
+  },
+  {
+   "qid": "Q5050948",
+   "label": "Caswell-Massey",
    "sitelinks": 2
   },
   {
@@ -758,8 +753,33 @@
    "sitelinks": 2
   },
   {
+   "qid": "Q4874312",
+   "label": "Bayankala",
+   "sitelinks": 2
+  },
+  {
+   "qid": "Q4930376",
+   "label": "Bluemercury",
+   "sitelinks": 2
+  },
+  {
+   "qid": "Q51643883",
+   "label": "Carl A. H\u00f8yers Stomatolfabrikk",
+   "sitelinks": 2
+  },
+  {
    "qid": "Q30595236",
    "label": "Piesse & Lubin",
+   "sitelinks": 2
+  },
+  {
+   "qid": "Q138604040",
+   "label": "Booksy",
+   "sitelinks": 2
+  },
+  {
+   "qid": "Q136222804",
+   "label": "FOREO",
    "sitelinks": 2
   },
   {
@@ -776,26 +796,6 @@
    "qid": "Q7880095",
    "label": "Ultima II",
    "sitelinks": 2
-  },
-  {
-   "qid": "Q138604040",
-   "label": "Booksy",
-   "sitelinks": 2
-  },
-  {
-   "qid": "Q51643883",
-   "label": "Carl A. H\u00f8yers Stomatolfabrikk",
-   "sitelinks": 2
-  },
-  {
-   "qid": "Q136222804",
-   "label": "FOREO",
-   "sitelinks": 2
-  },
-  {
-   "qid": "Q17077228",
-   "label": "Rachel K",
-   "sitelinks": 1
   },
   {
    "qid": "Q109000979",
@@ -848,6 +848,11 @@
    "sitelinks": 1
   },
   {
+   "qid": "Q17077228",
+   "label": "Rachel K",
+   "sitelinks": 1
+  },
+  {
    "qid": "Q4792656",
    "label": "Armand Dupree",
    "sitelinks": 1
@@ -863,13 +868,33 @@
    "sitelinks": 1
   },
   {
-   "qid": "Q22908167",
-   "label": "RealSelf",
+   "qid": "Q16835173",
+   "label": "DEX New York",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q16864872",
+   "label": "Ebony Fashion Fair",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q21593047",
+   "label": "Dermstore",
    "sitelinks": 1
   },
   {
    "qid": "Q23671678",
    "label": "Tarte, Inc.",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q58494514",
+   "label": "Milk Makeup",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q22908167",
+   "label": "RealSelf",
    "sitelinks": 1
   },
   {
@@ -918,48 +943,8 @@
    "sitelinks": 1
   },
   {
-   "qid": "Q16835173",
-   "label": "DEX New York",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q16864872",
-   "label": "Ebony Fashion Fair",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q21593047",
-   "label": "Dermstore",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q6888376",
-   "label": "Modelinia",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q6904029",
-   "label": "Montagne Jeunesse",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q7077217",
-   "label": "odaban",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q7928246",
-   "label": "Vie at Home",
-   "sitelinks": 1
-  },
-  {
    "qid": "Q133258700",
    "label": "H Beauty",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q58494514",
-   "label": "Milk Makeup",
    "sitelinks": 1
   },
   {
@@ -985,6 +970,26 @@
   {
    "qid": "Q140471223",
    "label": "Cocosolis",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q6888376",
+   "label": "Modelinia",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q6904029",
+   "label": "Montagne Jeunesse",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q7077217",
+   "label": "odaban",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q7928246",
+   "label": "Vie at Home",
    "sitelinks": 1
   }
  ]

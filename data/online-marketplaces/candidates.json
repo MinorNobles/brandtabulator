@@ -1,5 +1,5 @@
 {
- "computed_at": "2026-11-23",
+ "computed_at": "2026-11-30",
  "query": "SELECT DISTINCT ?item ?itemLabel ?sitelinks WHERE { { ?item wdt:P31 wd:Q3390477 . } UNION { ?item wdt:P452 wd:Q3390477 . } ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . ?item wikibase:sitelinks ?sitelinks . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } ORDER BY DESC(?sitelinks) LIMIT 1000",
  "candidates": [
   {
@@ -10,12 +10,12 @@
   {
    "qid": "Q114258161",
    "label": "Temu",
-   "sitelinks": 49
+   "sitelinks": 50
   },
   {
    "qid": "Q29904317",
    "label": "AliExpress",
-   "sitelinks": 49
+   "sitelinks": 50
   },
   {
    "qid": "Q107377209",
@@ -153,6 +153,11 @@
    "sitelinks": 5
   },
   {
+   "qid": "Q4051696",
+   "label": "Tradera",
+   "sitelinks": 5
+  },
+  {
    "qid": "Q7303547",
    "label": "Redbubble",
    "sitelinks": 5
@@ -168,11 +173,6 @@
    "sitelinks": 5
   },
   {
-   "qid": "Q4051696",
-   "label": "Tradera",
-   "sitelinks": 4
-  },
-  {
    "qid": "Q97658635",
    "label": "Lamoda",
    "sitelinks": 4
@@ -180,6 +180,11 @@
   {
    "qid": "Q125981507",
    "label": "TikTok Shop",
+   "sitelinks": 4
+  },
+  {
+   "qid": "Q18168341",
+   "label": "rover.com",
    "sitelinks": 4
   },
   {
@@ -195,11 +200,6 @@
   {
    "qid": "Q28127117",
    "label": "CGTrader",
-   "sitelinks": 4
-  },
-  {
-   "qid": "Q18168341",
-   "label": "rover.com",
    "sitelinks": 4
   },
   {
@@ -228,11 +228,6 @@
    "sitelinks": 3
   },
   {
-   "qid": "Q138791818",
-   "label": "GuruWalk",
-   "sitelinks": 3
-  },
-  {
    "qid": "Q17050956",
    "label": "ClickBus",
    "sitelinks": 3
@@ -258,19 +253,14 @@
    "sitelinks": 3
   },
   {
-   "qid": "Q39059538",
-   "label": "jiji.ng",
+   "qid": "Q138791818",
+   "label": "GuruWalk",
    "sitelinks": 3
   },
   {
-   "qid": "Q113371997",
-   "label": "24S",
-   "sitelinks": 2
-  },
-  {
-   "qid": "Q97371372",
-   "label": "Maremagnum",
-   "sitelinks": 2
+   "qid": "Q39059538",
+   "label": "jiji.ng",
+   "sitelinks": 3
   },
   {
    "qid": "Q20715684",
@@ -285,6 +275,16 @@
   {
    "qid": "Q138604040",
    "label": "Booksy",
+   "sitelinks": 2
+  },
+  {
+   "qid": "Q113371997",
+   "label": "24S",
+   "sitelinks": 2
+  },
+  {
+   "qid": "Q97371372",
+   "label": "Maremagnum",
    "sitelinks": 2
   },
   {
@@ -308,13 +308,13 @@
    "sitelinks": 2
   },
   {
-   "qid": "Q124304528",
-   "label": "Clicktrans",
+   "qid": "Q117767926",
+   "label": "TakeLessons",
    "sitelinks": 2
   },
   {
-   "qid": "Q140287877",
-   "label": "Lazada Philippines",
+   "qid": "Q124304528",
+   "label": "Clicktrans",
    "sitelinks": 2
   },
   {
@@ -358,6 +358,41 @@
    "sitelinks": 2
   },
   {
+   "qid": "Q140287877",
+   "label": "Lazada Philippines",
+   "sitelinks": 2
+  },
+  {
+   "qid": "Q27889316",
+   "label": "BoutiqueAfricaine.com",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q22080310",
+   "label": "Bark",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q125345974",
+   "label": "MyDeal",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q14644751",
+   "label": "becoacht.com",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q17019397",
+   "label": "Oneflare",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q19646230",
+   "label": "Luxify",
+   "sitelinks": 1
+  },
+  {
    "qid": "Q104846548",
    "label": "Swimply",
    "sitelinks": 1
@@ -388,33 +423,13 @@
    "sitelinks": 1
   },
   {
-   "qid": "Q27889316",
-   "label": "BoutiqueAfricaine.com",
+   "qid": "Q4744124",
+   "label": "American Information Exchange",
    "sitelinks": 1
   },
   {
-   "qid": "Q22080310",
-   "label": "Bark",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q125345974",
-   "label": "MyDeal",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q14644751",
-   "label": "becoacht.com",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q17019397",
-   "label": "Oneflare",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q19646230",
-   "label": "Luxify",
+   "qid": "Q4903923",
+   "label": "Bid4Assets",
    "sitelinks": 1
   },
   {
@@ -448,11 +463,6 @@
    "sitelinks": 1
   },
   {
-   "qid": "Q117767926",
-   "label": "TakeLessons",
-   "sitelinks": 1
-  },
-  {
    "qid": "Q131553572",
    "label": "Daft.ie",
    "sitelinks": 1
@@ -460,16 +470,6 @@
   {
    "qid": "Q128265812",
    "label": "Propstore",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q65090792",
-   "label": "The RealReal",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q138545698",
-   "label": "POIZON",
    "sitelinks": 1
   },
   {
@@ -513,6 +513,21 @@
    "sitelinks": 1
   },
   {
+   "qid": "Q54958366",
+   "label": "Tradesy",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q65090792",
+   "label": "The RealReal",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q138545698",
+   "label": "POIZON",
+   "sitelinks": 1
+  },
+  {
    "qid": "Q27150174",
    "label": "Peerspace",
    "sitelinks": 1
@@ -520,11 +535,6 @@
   {
    "qid": "Q48791881",
    "label": "Spacer",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q54958366",
-   "label": "Tradesy",
    "sitelinks": 1
   }
  ]

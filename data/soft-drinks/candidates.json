@@ -1,5 +1,5 @@
 {
- "computed_at": "2026-11-23",
+ "computed_at": "2026-11-30",
  "query": "SELECT DISTINCT ?item ?itemLabel ?sitelinks WHERE { { ?item wdt:P31 wd:Q114392939 . } UNION { ?item wdt:P31/wdt:P279* wd:Q147538 . } ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . ?item wikibase:sitelinks ?sitelinks . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } ORDER BY DESC(?sitelinks) LIMIT 1000",
  "candidates": [
   {
@@ -68,11 +68,6 @@
    "sitelinks": 21
   },
   {
-   "qid": "Q172209",
-   "label": "Q172209",
-   "sitelinks": 21
-  },
-  {
    "qid": "Q707412",
    "label": "Sinalco",
    "sitelinks": 19
@@ -80,6 +75,11 @@
   {
    "qid": "Q284148",
    "label": "Burn",
+   "sitelinks": 18
+  },
+  {
+   "qid": "Q172209",
+   "label": "Q172209",
    "sitelinks": 18
   },
   {
@@ -113,11 +113,6 @@
    "sitelinks": 10
   },
   {
-   "qid": "Q1817063",
-   "label": "Lemon & Paeroa",
-   "sitelinks": 9
-  },
-  {
    "qid": "Q1165857",
    "label": "Vinea",
    "sitelinks": 9
@@ -130,6 +125,11 @@
   {
    "qid": "Q3006006",
    "label": "Crystal Pepsi",
+   "sitelinks": 9
+  },
+  {
+   "qid": "Q1817063",
+   "label": "Lemon & Paeroa",
    "sitelinks": 9
   },
   {
@@ -223,6 +223,11 @@
    "sitelinks": 4
   },
   {
+   "qid": "Q3959196",
+   "label": "Shark",
+   "sitelinks": 4
+  },
+  {
    "qid": "Q1825420",
    "label": "Rose's lime juice",
    "sitelinks": 4
@@ -230,11 +235,6 @@
   {
    "qid": "Q2262742",
    "label": "Barr Cola",
-   "sitelinks": 4
-  },
-  {
-   "qid": "Q3959196",
-   "label": "Shark",
    "sitelinks": 4
   },
   {
@@ -313,13 +313,13 @@
    "sitelinks": 3
   },
   {
-   "qid": "Q108101704",
-   "label": "Red lemonade",
+   "qid": "Q11264601",
+   "label": "Gabu Gabu!",
    "sitelinks": 2
   },
   {
-   "qid": "Q11264601",
-   "label": "Gabu Gabu!",
+   "qid": "Q108101704",
+   "label": "Red lemonade",
    "sitelinks": 2
   },
   {
@@ -335,6 +335,11 @@
   {
    "qid": "Q6786204",
    "label": "Match",
+   "sitelinks": 2
+  },
+  {
+   "qid": "Q136340072",
+   "label": "Bornir Dhuchnir Doi",
    "sitelinks": 2
   },
   {
@@ -388,11 +393,6 @@
    "sitelinks": 2
   },
   {
-   "qid": "Q136340072",
-   "label": "Bornir Dhuchnir Doi",
-   "sitelinks": 2
-  },
-  {
    "qid": "Q16920231",
    "label": "Jupi\u00f1a",
    "sitelinks": 1
@@ -443,23 +443,8 @@
    "sitelinks": 1
   },
   {
-   "qid": "Q122929434",
-   "label": "Coca-Cola with Coffee",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q125470253",
-   "label": "Coca-Cola Spiced",
-   "sitelinks": 1
-  },
-  {
    "qid": "Q106432380",
    "label": "Pabst Blue Ribbon THC-infused seltzer",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q115978878",
-   "label": "Swee Touch Nee",
    "sitelinks": 1
   },
   {
@@ -498,13 +483,28 @@
    "sitelinks": 1
   },
   {
+   "qid": "Q115978878",
+   "label": "Swee Touch Nee",
+   "sitelinks": 1
+  },
+  {
    "qid": "Q120727385",
    "label": "Suiza Dairy",
    "sitelinks": 1
   },
   {
+   "qid": "Q122929434",
+   "label": "Coca-Cola with Coffee",
+   "sitelinks": 1
+  },
+  {
    "qid": "Q124077458",
    "label": "Coca-Cola Cherry Vanilla",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q125470253",
+   "label": "Coca-Cola Spiced",
    "sitelinks": 1
   },
   {

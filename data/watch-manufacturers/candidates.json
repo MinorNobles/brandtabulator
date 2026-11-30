@@ -1,5 +1,5 @@
 {
- "computed_at": "2026-11-23",
+ "computed_at": "2026-11-30",
  "query": "SELECT DISTINCT ?item ?itemLabel ?sitelinks WHERE { { ?item wdt:P452 wd:Q41767 . } UNION { ?item wdt:P452 wd:Q63346664 . } UNION { ?item wdt:P1056 wd:Q178794 . } UNION { ?item wdt:P31 wd:Q136094627 . } ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . ?item wikibase:sitelinks ?sitelinks . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } ORDER BY DESC(?sitelinks) LIMIT 400",
  "candidates": [
   {
@@ -28,13 +28,13 @@
    "sitelinks": 41
   },
   {
-   "qid": "Q659096",
-   "label": "Patek Philippe & Co.",
+   "qid": "Q659224",
+   "label": "Omega SA",
    "sitelinks": 40
   },
   {
-   "qid": "Q659224",
-   "label": "Omega SA",
+   "qid": "Q659096",
+   "label": "Patek Philippe & Co.",
    "sitelinks": 40
   },
   {
@@ -213,13 +213,13 @@
    "sitelinks": 14
   },
   {
-   "qid": "Q1758680",
-   "label": "Poljot",
+   "qid": "Q2708181",
+   "label": "Van Cleef & Arpels",
    "sitelinks": 14
   },
   {
-   "qid": "Q2708181",
-   "label": "Van Cleef & Arpels",
+   "qid": "Q1758680",
+   "label": "Poljot",
    "sitelinks": 14
   },
   {
@@ -403,13 +403,13 @@
    "sitelinks": 7
   },
   {
-   "qid": "Q3375046",
-   "label": "Pequignet",
+   "qid": "Q1496822",
+   "label": "Geneva seal",
    "sitelinks": 7
   },
   {
-   "qid": "Q1496822",
-   "label": "Geneva seal",
+   "qid": "Q3375046",
+   "label": "Pequignet",
    "sitelinks": 7
   },
   {
