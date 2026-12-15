@@ -1,11 +1,11 @@
 {
- "computed_at": "2026-11-30",
+ "computed_at": "2026-12-15",
  "query": "SELECT DISTINCT ?item ?itemLabel ?sitelinks WHERE { { ?item wdt:P31 wd:Q114392939 . } UNION { ?item wdt:P31/wdt:P279* wd:Q147538 . } ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . ?item wikibase:sitelinks ?sitelinks . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } ORDER BY DESC(?sitelinks) LIMIT 1000",
  "candidates": [
   {
    "qid": "Q2813",
    "label": "Coca-Cola",
-   "sitelinks": 155
+   "sitelinks": 156
   },
   {
    "qid": "Q47719",
@@ -48,19 +48,24 @@
    "sitelinks": 27
   },
   {
-   "qid": "Q685005",
-   "label": "Ovaltine",
-   "sitelinks": 26
-  },
-  {
    "qid": "Q1206045",
    "label": "ramune",
+   "sitelinks": 27
+  },
+  {
+   "qid": "Q685005",
+   "label": "Ovaltine",
    "sitelinks": 26
   },
   {
    "qid": "Q1146721",
    "label": "Drambuie",
    "sitelinks": 24
+  },
+  {
+   "qid": "Q172209",
+   "label": "Q172209",
+   "sitelinks": 22
   },
   {
    "qid": "Q934273",
@@ -75,11 +80,6 @@
   {
    "qid": "Q284148",
    "label": "Burn",
-   "sitelinks": 18
-  },
-  {
-   "qid": "Q172209",
-   "label": "Q172209",
    "sitelinks": 18
   },
   {
@@ -183,11 +183,6 @@
    "sitelinks": 5
   },
   {
-   "qid": "Q97225239",
-   "label": "Nocco",
-   "sitelinks": 5
-  },
-  {
    "qid": "Q5446350",
    "label": "Fibe Mini",
    "sitelinks": 5
@@ -205,6 +200,11 @@
   {
    "qid": "Q7907710",
    "label": "V",
+   "sitelinks": 5
+  },
+  {
+   "qid": "Q97225239",
+   "label": "Nocco",
    "sitelinks": 5
   },
   {
@@ -313,13 +313,18 @@
    "sitelinks": 3
   },
   {
-   "qid": "Q11264601",
-   "label": "Gabu Gabu!",
+   "qid": "Q6786204",
+   "label": "Match",
    "sitelinks": 2
   },
   {
    "qid": "Q108101704",
    "label": "Red lemonade",
+   "sitelinks": 2
+  },
+  {
+   "qid": "Q11264601",
+   "label": "Gabu Gabu!",
    "sitelinks": 2
   },
   {
@@ -330,11 +335,6 @@
   {
    "qid": "Q136132285",
    "label": "Gorilla Energy",
-   "sitelinks": 2
-  },
-  {
-   "qid": "Q6786204",
-   "label": "Match",
    "sitelinks": 2
   },
   {
@@ -393,16 +393,6 @@
    "sitelinks": 2
   },
   {
-   "qid": "Q16920231",
-   "label": "Jupi\u00f1a",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q48965868",
-   "label": "Eastroc Super Drink",
-   "sitelinks": 1
-  },
-  {
    "qid": "Q4863348",
    "label": "Barrelhead Root Beer",
    "sitelinks": 1
@@ -410,6 +400,11 @@
   {
    "qid": "Q4881550",
    "label": "Bejois Mango Drink",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q5130387",
+   "label": "Claytons",
    "sitelinks": 1
   },
   {
@@ -440,6 +435,16 @@
   {
    "qid": "Q7634395",
    "label": "Suero Oral",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q16920231",
+   "label": "Jupi\u00f1a",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q48965868",
+   "label": "Eastroc Super Drink",
    "sitelinks": 1
   },
   {

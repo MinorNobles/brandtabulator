@@ -1,5 +1,5 @@
 {
- "computed_at": "2026-11-30",
+ "computed_at": "2026-12-15",
  "query": "SELECT DISTINCT ?item ?itemLabel ?sitelinks WHERE { { ?item wdt:P31 wd:Q3390477 . } UNION { ?item wdt:P452 wd:Q3390477 . } ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . ?item wikibase:sitelinks ?sitelinks . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } ORDER BY DESC(?sitelinks) LIMIT 1000",
  "candidates": [
   {
@@ -118,24 +118,19 @@
    "sitelinks": 7
   },
   {
-   "qid": "Q12476649",
-   "label": "Blibli",
+   "qid": "Q4537982",
+   "label": "Yandex Market",
    "sitelinks": 7
   },
   {
-   "qid": "Q4537982",
-   "label": "Yandex Market",
+   "qid": "Q12476649",
+   "label": "Blibli",
    "sitelinks": 7
   },
   {
    "qid": "Q16382903",
    "label": "BrickLink",
    "sitelinks": 7
-  },
-  {
-   "qid": "Q3228701",
-   "label": "leboncoin",
-   "sitelinks": 6
   },
   {
    "qid": "Q17008943",
@@ -183,13 +178,13 @@
    "sitelinks": 4
   },
   {
-   "qid": "Q18168341",
-   "label": "rover.com",
+   "qid": "Q28127117",
+   "label": "CGTrader",
    "sitelinks": 4
   },
   {
-   "qid": "Q55775893",
-   "label": "StockX",
+   "qid": "Q18168341",
+   "label": "rover.com",
    "sitelinks": 4
   },
   {
@@ -198,8 +193,8 @@
    "sitelinks": 4
   },
   {
-   "qid": "Q28127117",
-   "label": "CGTrader",
+   "qid": "Q55775893",
+   "label": "StockX",
    "sitelinks": 4
   },
   {
@@ -278,16 +273,6 @@
    "sitelinks": 2
   },
   {
-   "qid": "Q113371997",
-   "label": "24S",
-   "sitelinks": 2
-  },
-  {
-   "qid": "Q97371372",
-   "label": "Maremagnum",
-   "sitelinks": 2
-  },
-  {
    "qid": "Q11863880",
    "label": "huuto.net",
    "sitelinks": 2
@@ -305,6 +290,16 @@
   {
    "qid": "Q6084252",
    "label": "\u00c7i\u00e7eksepeti",
+   "sitelinks": 2
+  },
+  {
+   "qid": "Q113371997",
+   "label": "24S",
+   "sitelinks": 2
+  },
+  {
+   "qid": "Q97371372",
+   "label": "Maremagnum",
    "sitelinks": 2
   },
   {
@@ -353,13 +348,13 @@
    "sitelinks": 2
   },
   {
-   "qid": "Q55735432",
-   "label": "TradeKorea",
+   "qid": "Q140287877",
+   "label": "Lazada Philippines",
    "sitelinks": 2
   },
   {
-   "qid": "Q140287877",
-   "label": "Lazada Philippines",
+   "qid": "Q55735432",
+   "label": "TradeKorea",
    "sitelinks": 2
   },
   {
@@ -390,36 +385,6 @@
   {
    "qid": "Q19646230",
    "label": "Luxify",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q104846548",
-   "label": "Swimply",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q104856323",
-   "label": "Teachers Pay Teachers",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q111938393",
-   "label": "WabiSabiLabi",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q112724464",
-   "label": "SSNDOB",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q96373794",
-   "label": "Bookshop.org",
-   "sitelinks": 1
-  },
-  {
-   "qid": "Q108600562",
-   "label": "Minecraft Marketplace",
    "sitelinks": 1
   },
   {
@@ -460,6 +425,36 @@
   {
    "qid": "Q8029787",
    "label": "Wolf & Badger",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q104846548",
+   "label": "Swimply",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q104856323",
+   "label": "Teachers Pay Teachers",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q111938393",
+   "label": "WabiSabiLabi",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q112724464",
+   "label": "SSNDOB",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q96373794",
+   "label": "Bookshop.org",
+   "sitelinks": 1
+  },
+  {
+   "qid": "Q108600562",
+   "label": "Minecraft Marketplace",
    "sitelinks": 1
   },
   {
@@ -513,8 +508,8 @@
    "sitelinks": 1
   },
   {
-   "qid": "Q54958366",
-   "label": "Tradesy",
+   "qid": "Q27150174",
+   "label": "Peerspace",
    "sitelinks": 1
   },
   {
@@ -528,13 +523,13 @@
    "sitelinks": 1
   },
   {
-   "qid": "Q27150174",
-   "label": "Peerspace",
+   "qid": "Q48791881",
+   "label": "Spacer",
    "sitelinks": 1
   },
   {
-   "qid": "Q48791881",
-   "label": "Spacer",
+   "qid": "Q54958366",
+   "label": "Tradesy",
    "sitelinks": 1
   }
  ]

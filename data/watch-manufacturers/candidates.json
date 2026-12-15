@@ -1,5 +1,5 @@
 {
- "computed_at": "2026-11-30",
+ "computed_at": "2026-12-15",
  "query": "SELECT DISTINCT ?item ?itemLabel ?sitelinks WHERE { { ?item wdt:P452 wd:Q41767 . } UNION { ?item wdt:P452 wd:Q63346664 . } UNION { ?item wdt:P1056 wd:Q178794 . } UNION { ?item wdt:P31 wd:Q136094627 . } ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . ?item wikibase:sitelinks ?sitelinks . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } ORDER BY DESC(?sitelinks) LIMIT 400",
  "candidates": [
   {
@@ -28,13 +28,13 @@
    "sitelinks": 41
   },
   {
-   "qid": "Q659224",
-   "label": "Omega SA",
+   "qid": "Q659096",
+   "label": "Patek Philippe",
    "sitelinks": 40
   },
   {
-   "qid": "Q659096",
-   "label": "Patek Philippe & Co.",
+   "qid": "Q659224",
+   "label": "Omega SA",
    "sitelinks": 40
   },
   {
@@ -98,14 +98,14 @@
    "sitelinks": 26
   },
   {
-   "qid": "Q694107",
-   "label": "The Swatch Group",
+   "qid": "Q689240",
+   "label": "Richemont",
    "sitelinks": 26
   },
   {
-   "qid": "Q689240",
-   "label": "Richemont",
-   "sitelinks": 25
+   "qid": "Q694107",
+   "label": "The Swatch Group",
+   "sitelinks": 26
   },
   {
    "qid": "Q804327",
@@ -313,6 +313,11 @@
    "sitelinks": 10
   },
   {
+   "qid": "Q203454",
+   "label": "Edox",
+   "sitelinks": 9
+  },
+  {
    "qid": "Q723456",
    "label": "Universal Gen\u00e8ve",
    "sitelinks": 9
@@ -320,6 +325,11 @@
   {
    "qid": "Q4950531",
    "label": "Bovet Fleurier",
+   "sitelinks": 9
+  },
+  {
+   "qid": "Q2744515",
+   "label": "Doxa Watches",
    "sitelinks": 9
   },
   {
@@ -413,11 +423,6 @@
    "sitelinks": 7
   },
   {
-   "qid": "Q7370254",
-   "label": "Rotary Watches",
-   "sitelinks": 7
-  },
-  {
    "qid": "Q7339732",
    "label": "Roamer",
    "sitelinks": 7
@@ -428,14 +433,14 @@
    "sitelinks": 7
   },
   {
-   "qid": "Q17109402",
-   "label": "Luminox",
+   "qid": "Q7370254",
+   "label": "Rotary Watches",
    "sitelinks": 7
   },
   {
-   "qid": "Q1502844",
-   "label": "MeisterSinger GmbH & Co. KG",
-   "sitelinks": 6
+   "qid": "Q17109402",
+   "label": "Luminox",
+   "sitelinks": 7
   },
   {
    "qid": "Q3127942",
@@ -460,6 +465,11 @@
   {
    "qid": "Q376334",
    "label": "Adriatica",
+   "sitelinks": 5
+  },
+  {
+   "qid": "Q1502844",
+   "label": "MeisterSinger GmbH & Co. KG",
    "sitelinks": 5
   },
   {
@@ -643,13 +653,13 @@
    "sitelinks": 2
   },
   {
-   "qid": "Q5953842",
-   "label": "Hyderabad Allwyn Limited",
+   "qid": "Q17153839",
+   "label": "WeWOOD",
    "sitelinks": 2
   },
   {
-   "qid": "Q17153839",
-   "label": "WeWOOD",
+   "qid": "Q5953842",
+   "label": "Hyderabad Allwyn Limited",
    "sitelinks": 2
   },
   {
